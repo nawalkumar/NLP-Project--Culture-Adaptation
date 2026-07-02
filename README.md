@@ -56,6 +56,7 @@ Rather than deploying subjective 1-5 scoring setups, performance is measured usi
 | **Geographic Context**| 0 - 2 pts | Realistic portrayal of regional landscape, weather, and architecture. |
 | **Systemic De-biasing**| 0 - 2 pts | Successful preservation of positive attributes + elimination of baseline stereotypes. |
 
+# Other evaluation matrix are: LLM score and an adaptation density analysis that measured how much meaningful cultural content was introduced."
 ---
 
 ## 📦 Core Technologies & Hardware Specs
